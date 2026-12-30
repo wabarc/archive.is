@@ -1,6 +1,6 @@
 module github.com/wabarc/archive.is
 
-go 1.20
+go 1.22
 
 require (
 	github.com/PuerkitoBio/goquery v1.9.2
@@ -12,7 +12,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/andybalholm/cascadia v1.3.2 // indirect
 	github.com/fatih/color v1.17.0 // indirect
 	github.com/fortytw2/leaktest v1.3.0 // indirect
