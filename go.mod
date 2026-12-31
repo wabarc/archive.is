@@ -1,6 +1,6 @@
 module github.com/wabarc/archive.is
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.9.2
@@ -24,6 +24,6 @@ require (
 	github.com/refraction-networking/utls v1.3.2 // indirect
 	golang.org/x/crypto v0.27.0 // indirect
 	golang.org/x/sys v0.25.0 // indirect
-	golang.org/x/text v0.18.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	mvdan.cc/xurls/v2 v2.5.0 // indirect
 )
